@@ -1,6 +1,7 @@
 # AI Codebase X-Ray
 
 **AI Codebase X-Ray** is a local-first static code analysis and dependency intelligence web application built with Python and Streamlit. Upload a ZIP archive or point it at a public GitHub repository to inspect its architecture, explore an interactive dependency graph, evaluate change risk, simulate modification impact, and ask questions about the codebase.
+[AI Codebase X-Ray](https://modnlx56zzatc23cdmhw2a.streamlit.app/)
 
 ---
 
